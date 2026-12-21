@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Study & Revision Tracker</h1>
+    <p id="stats">0 / 0 completed</p>
+
+    <form id="topic-form">
+      <input id="subject" type="text" placeholder="Subject (e.g. OS)" required />
+      <input id="topic" type="text" placeholder="Topic (e.g. Deadlocks)" required />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="topic-list"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
